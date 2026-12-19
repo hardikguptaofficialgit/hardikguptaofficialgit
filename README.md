@@ -16,7 +16,7 @@
 | [<img src="https://strykerinside.vercel.app/images/misc/f5885b4be5.png" width="96" alt="Reachunt"><br>Reachunt][reachunt] | [<img src="https://strykerinside.vercel.app/images/misc/3cb1ec1c1b.png" width="96" alt="Pigglu Khelega"><br>Pigglu Khelega][pigglu] | [<img src="https://github.com/user-attachments/assets/14e20f95-39a8-4699-a137-6d6e820dc781" width="96" alt="NextFlow"><br>NextFlow][nextflow] | [<img src="https://strykerinside.vercel.app/images/projects/19916e087d.png" width="96" alt="Velocity Transit"><br>Velocity Transit][velocitytransit] | [<img src="https://strykerinside.vercel.app/images/misc/272ed0a9f9.png" width="96" alt="Socivo Platform"><br>Socivo Platform][socivo] |
 | [<img src="https://github.com/user-attachments/assets/555c6856-6761-4ec1-8abf-cbffe8364f22" width="96" alt="StrykerOS"><br>StrykerOS][strykeros] | [<img src="https://strykerinside.vercel.app/images/projects/42ca4de16e.png" width="96" alt="AstroNuvi"><br>AstroNuvi][astronuvi] | [<img src="https://strykerinside.vercel.app/images/projects/d4d9d1a2ba.png" width="96" alt="OpenSource Hire"><br>OpenSource Hire][opensourcehire] | [<img src="https://strykerinside.vercel.app/images/projects/quirra.png" width="96" alt="Quirra"><br>Quirra][quirra] | |
 
-B.Tech CSE (AI/ML) · KIIT University · 2024–2028 · Bhubaneswar, India
+
 
 
 
@@ -50,3 +50,35 @@ B.Tech CSE (AI/ML) · KIIT University · 2024–2028 · Bhubaneswar, India
 [velocitybrain]: https://velocitybrain.vercel.app
 [i-staylokal]: https://strykerinside.vercel.app/images/projects/e5ed1fe31b.png
 
+
+
+### Experience
+
+| Company | Role & impact |
+| :--: | :-- |
+| <img src="https://strykerinside.vercel.app/images/logos/frizzle.png" width="40" alt="Frizzle"> | **Software Engineer Intern · Frizzle (YC S25)**<br>Aug–Oct 2026 · Remote (San Francisco)<br>Replaced manual worksheet-grading setup with a conversational AI chat that configures grading and evaluates worksheets; redesigned the UI and built internal tools. |
+| <img src="https://strykerinside.vercel.app/images/logos/sparkeefy.png" width="40" alt="Sparkeefy"> | **Backend Engineer · Sparkeefy**<br>Jul–Aug 2026 · Remote<br>Built the production backend and Wingman AI chat backend; implemented authentication, entitlements, rate limiting and security fixes, and built internal testing tools. |
+| <img src="https://strykerinside.vercel.app/images/logos/reticle.png" width="40" alt="Reticle"> | **Open Source Contributor · Reticle**<br>Jul 2026–Present · Remote<br>Contributing to an AI verification platform; merged a 4,500+ LOC, 46-file dev HUD redesign and a bridge reliability fix, and improved assertion grammar. |
+| <img src="https://strykerinside.vercel.app/nextroundai.jpg" width="40" alt="NextRound"> | **Frontend Engineer Intern · NextRound Private Limited**<br>Jun–Aug 2025 · Remote<br>Built a meeting-transcription Chrome extension with real-time audio capture and WebSocket streaming: sub-1-second latency, 100+ concurrent sessions and 50+ test hours. Designed responsive live-caption and transcript interfaces, reducing retrieval time by 80%. |
+
+### Education
+
+**KIIT University** · B.Tech in Computer Science & Engineering (AI/ML Specialization) · 2024–2028
+
+### Skills
+
+**Languages:** TypeScript, JavaScript, C++, C, Dart, PHP<br>**Frontend:** React.js, Next.js, Flutter, Tailwind CSS, HTML5, CSS3, PWA<br>**Backend:** Node.js, Express.js, REST APIs, WebSockets, Socket.IO, Redis<br>**AI/ML:** OpenAI, Anthropic, Gemini, Llama, RAG, Prompt Engineering, TensorFlow<br>**DB & DevOps:** Firebase, PostgreSQL, Docker, Vercel, Render, PostHog, API Design
+
+### Achievements
+
+**Adobe University Hackathon 2026:** Top 400 of 26,760 teams<br>**YC Hackathon:** Top applicant, selected from 2,000+<br>**GDG Hackathon – Building Bad:** Winner<br>**Growth Hackathon at The Residency:** Participant; pitched LinkitApp.in
+
+### Blogs
+
+| [**Edge Caching & CDN ( Netflix )**](https://strykerinside.vercel.app/blogs/system-design-simply-tp1)<br><sub>System design · 17 min read</sub> | [**Bloom Filters for AI Agents: The Small Cache Trick That Saved My Retrieval Pipeline**](https://strykerinside.vercel.app/blogs/bloom-filters-for-ai-agents-the-small-cache-trick-that-saved-my-retrieval-pipeline-5cd4)<br><sub>AI agents · 2 min read</sub> |
+| :-- | :-- |
+| [**How SigNoz Helped Me Debug Linkit Before 200+ Creators Noticed the Problem**](https://strykerinside.vercel.app/blogs/how-signoz-helped-me-debug-linkit-before-200-creators-noticed-the-problem-bdl)<br><sub>Debugging · 4 min read</sub> | [**Inside the Engineering of Linkit**](https://strykerinside.vercel.app/blogs/inside-the-engineering-of-linkit-3g2n)<br><sub>Architecture · 7 min read</sub> |
+
+### Contributions
+
+[![GitHub contribution chart](https://ghchart.rshah.org/8ec8c1/hardikguptaofficialgit)](https://github.com/hardikguptaofficialgit)
