@@ -1,5 +1,12 @@
-<img width="2172" height="724" alt="Hardik Gupta – software engineer and builder. I build production backends, full-stack web apps, and AI-integrated systems. KIIT University, CSE AI/ML." src="https://github.com/user-attachments/assets/0829d885-4612-4b5c-aaad-cb57ecb66d3f" />
+# Hardik Gupta
 
+<img align="right" width="360" src="https://strykerinside.vercel.app/hardik-portrait.png" alt="A person with a flashlight in a monochrome forest">
+
+Software Engineer · Builder
+
+I build production backends and AI-integrated systems.
+
+<br clear="right">
 
 
 <p align="center">
@@ -10,13 +17,14 @@
 </p>
 
 ### Selected work
-
+<div align="center">
+  
 | [<img src="https://strykerinside.vercel.app/images/projects/c33832bed4.png" width="96" alt="Linkit"><br>Linkit][linkit] | [<img src="https://strykerinside.vercel.app/images/projects/e5ed1fe31b.png" width="96" alt="StayLokal"><br>StayLokal][staylokal] | [<img src="https://strykerinside.vercel.app/images/misc/d4b56894cf.png" width="96" alt="C25Go"><br>C25Go][c25go] | [<img src="https://strykerinside.vercel.app/images/projects/6b255d438b.png" width="96" alt="Velocity Brain"><br>Velocity Brain][velocitybrain] | [<img src="https://strykerinside.vercel.app/images/misc/a7db69dcc8.png" width="96" alt="NuviBrainz"><br>NuviBrainz][nuvibrainz] |
 | :---: | :---: | :---: | :---: | :---: |
 | [<img src="https://strykerinside.vercel.app/images/misc/f5885b4be5.png" width="96" alt="Reachunt"><br>Reachunt][reachunt] | [<img src="https://strykerinside.vercel.app/images/misc/3cb1ec1c1b.png" width="96" alt="Pigglu Khelega"><br>Pigglu Khelega][pigglu] | [<img src="https://github.com/user-attachments/assets/14e20f95-39a8-4699-a137-6d6e820dc781" width="96" alt="NextFlow"><br>NextFlow][nextflow] | [<img src="https://strykerinside.vercel.app/images/projects/19916e087d.png" width="96" alt="Velocity Transit"><br>Velocity Transit][velocitytransit] | [<img src="https://strykerinside.vercel.app/images/misc/272ed0a9f9.png" width="96" alt="Socivo Platform"><br>Socivo Platform][socivo] |
 | [<img src="https://github.com/user-attachments/assets/555c6856-6761-4ec1-8abf-cbffe8364f22" width="96" alt="StrykerOS"><br>StrykerOS][strykeros] | [<img src="https://strykerinside.vercel.app/images/projects/42ca4de16e.png" width="96" alt="AstroNuvi"><br>AstroNuvi][astronuvi] | [<img src="https://strykerinside.vercel.app/images/projects/d4d9d1a2ba.png" width="96" alt="OpenSource Hire"><br>OpenSource Hire][opensourcehire] | [<img src="https://strykerinside.vercel.app/images/projects/quirra.png" width="96" alt="Quirra"><br>Quirra][quirra] | |
 
-
+</div>
 
 
 
@@ -71,7 +79,13 @@
 
 ### Achievements
 
-**Adobe University Hackathon 2026:** Top 400 of 26,760 teams<br>**YC Hackathon:** Top applicant, selected from 2,000+<br>**GDG Hackathon – Building Bad:** Winner<br>**Growth Hackathon at The Residency:** Participant; pitched LinkitApp.in
+| | Achievement |
+| :---: | :--- |
+| <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNrny_nvp6LARwRDfsB4pTpmSM0hFEVGIvndRbMuBlutvyyocCiH9TZg&s=10" width="32" alt="Adobe"> | **Adobe University Hackathon 2026**<br>Top 400 of 26,760 teams |
+| <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHZEuWg1DSjG7W9DQ1Yl4ti8wj4I2DlGjZvg&s" width="32" alt="Y Combinator"> | **YC Hackathon**<br>Top applicant, selected from 2,000+ |
+| <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx1ifvMfrD9VzaphHBYLhM6wUV-YHR0g28Ow&s" width="32" alt="GDG"> | **GDG Hackathon - Building Bad**<br>Winner |
+| <img width="32" height="32" alt="The Residency" src="https://github.com/user-attachments/assets/8a44a7c0-5242-4f00-98fb-ab19e0715a28" /> | **Growth Hackathon at The Residency**<br>Participant; pitched LinkitApp.in |
+
 
 ### Blogs
 
